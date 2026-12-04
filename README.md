@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://valentinperies.fr/?v=xp"><img src="./assets/banner.svg" width="100%" alt="Valentin Périès, développeur à Lyon, en recherche d'alternance de 2 ans" /></a>
+<a href="https://valentinperies.fr/?v=xp"><img src="./assets/banner.svg" width="100%" alt="Valentin Périès, développeur IA à Lyon, mobile partout en France, en recherche d'alternance de 2 ans" /></a>
 
 <br/><br/>
 
@@ -13,19 +13,19 @@
 
 <br/>
 
-<a href="mailto:contact@valentinperies.fr"><img src="./assets/bounty.svg" width="100%" alt="Contrat recherché : alternance de 2 ans. Valentin Périès, développeur. Bac+5, EPSI Lyon. Lyon, hybride ou télétravail, dès maintenant. contact@valentinperies.fr" /></a>
+<a href="mailto:contact@valentinperies.fr"><img src="./assets/bounty.svg" width="100%" alt="Contrat recherché : alternance de 2 ans. Valentin Périès, développeur. Master IA, EPSI Lyon. Lyon, Paris ou toute la France, dès maintenant. contact@valentinperies.fr" /></a>
 
 <br/>
 
 <img src="./assets/title-missions.svg" width="100%" alt="Missions" />
 
 <p align="center">
-  <a href="https://rateur.github.io/sumi/"><img src="./assets/mission-sumi.svg" width="100%" alt="Sumi, nouveau : une île en haut de l'écran Windows qui affiche l'heure, puis la musique. Rust, Tauri, Svelte. v0.4.0, MIT." /></a>
+  <a href="https://sumi.rateur.fr/"><img src="./assets/mission-sumi.svg" width="100%" alt="Sumi : une île en haut de l'écran Windows qui affiche l'heure, puis la musique. Rust, Tauri, Svelte. v0.9.1, plus de 480 tests, MIT." /></a>
 </p>
 
 <p align="center">
   <img src="./assets/mission-01.svg" width="49%" alt="Mission 01, Nutri-Predict, full-stack, livré : prédit la variation de poids d'une portion. R² 0,985 sur données simulées. Certification RNCP 2026." />
-  <a href="https://github.com/Rateur/WildAIprint-Modele-CNN"><img src="./assets/mission-02.svg" width="49%" alt="Mission 02, WildAIprint, vision, re-testé : fuite de données corrigée, 83 % annoncés puis 26 % mesurés sur 38 photos." /></a>
+  <a href="https://github.com/Rateur/WildAIprint-Modele-CNN"><img src="./assets/mission-02.svg" width="49%" alt="Mission 02, WildAIprint, vision, re-testé : fuite de données corrigée, 83 % annoncés puis 26 % mesurés ; repris avec DINOv2 : 48 % sur 104 photos de test." /></a>
   <a href="https://opendata2025.netlify.app"><img src="./assets/mission-03.svg" width="49%" alt="Mission 03, Observatoire de la parité, data, en ligne : temps de parole femmes / hommes à la TV ; 33 chaînes sur 35 sous les 50 % en 2020." /></a>
   <img src="./assets/mission-04.svg" width="49%" alt="Mission 04, Assistant famille, en cours : répond sur les papiers de la maison, tourne sur mon NAS, rien dans le cloud." />
   <a href="https://github.com/Rateur/SevenArtList"><img src="./assets/mission-05.svg" width="49%" alt="Mission 05, SevenArtList, full-stack, en cours : trouver un film, voir où le regarder, suivre sa watchlist. Next.js et Supabase." /></a>
