@@ -24,7 +24,7 @@ ICONS = json.loads((ROOT / "tools" / "icons.json").read_text())
 NAME_1, NAME_2 = "VALENTIN", "PÉRIÈS"
 KATAKANA = "ヴァランタン・ペリエス"
 KICKER = "CHASSEUR DE PRIMES  ·  LYON"
-ROLE = "Développeur data & full-stack"
+ROLE = "Développeur IA"
 PROMPT = "> alternance 2 ans · dès maintenant"
 EMAIL = "contact@valentinperies.fr"
 
@@ -45,7 +45,7 @@ MISSIONS = [  # id, nom, type, statut, (ligne1, ligne2), kpi ("→" dessiné), l
      ("Prédit la variation de poids d'une portion.", ""),
      "R² 0,985", "données simulées", "certif RNCP 2026"),
     ("02", "WILDAIPRINT", "VISION", "RE-TESTÉ",
-     ("Fuite de données trouvée et corrigée,", "re-testé sur 38 photos."),
+     ("Fuite de données trouvée et corrigée,", "puis 48 % sur 104 photos (DINOv2)."),
      "83 % → 26 %", "annoncé, puis mesuré", "Rateur/WildAIprint-Modele-CNN"),
     ("03", "OBSERVATOIRE PARITÉ", "DATA", "EN LIGNE",
      ("Temps de parole femmes / hommes à la TV.", ""),
@@ -62,9 +62,9 @@ MISSIONS = [  # id, nom, type, statut, (ligne1, ligne2), kpi ("→" dessiné), l
 SECTIONS = [("title-missions", "MISSIONS"), ("title-radar", "RADAR"),
             ("title-signal", "SIGNAL"), ("title-soundtrack", "BANDE-SON")]
 
-SUMI = {"name": "SUMI", "version": "v0.4.0 · MIT",
+SUMI = {"name": "SUMI", "version": "v0.9.1 · MIT",
         "pitch": ("Une île en haut de l'écran Windows.", "L'heure, puis la musique."),
-        "link": "rateur.github.io/sumi"}
+        "link": "sumi.rateur.fr"}
 FEATURED_TECH = {"Rust", "Tauri", "Svelte"}  # la stack de Sumi, en ambre
 SUMI_LOGO = "M292 330H732A80 80 0 0 1 732 490H566C540 490 522.5 525.3 553.1 551A64 64 0 1 1 470.9 551C501.5 525.3 484 490 458 490H292A80 80 0 0 1 292 330Z"
 
@@ -214,7 +214,7 @@ def arrow(x, y, s, fill):
 def build_banner():
     W, H = 1280, 360
     rnd = random.Random(11)
-    d = Doc(W, H, "Valentin Périès, développeur à Lyon, en recherche d'alternance de 2 ans")
+    d = Doc(W, H, "Valentin Périès, développeur IA à Lyon, mobile partout en France, en recherche d'alternance de 2 ans")
     PX, PY, R, T = 985, 182, 146, 40  # planète : centre, rayon, période de rotation (s)
     d.defs += [
         f'<clipPath id="card"><rect width="{W}" height="{H}" rx="16"/></clipPath>',
@@ -432,7 +432,7 @@ def build_radar():
 # ───────────────────────────── AVIS DE PRIME ─────────────────────────────
 def build_bounty():
     W, H = 880, 290
-    d = Doc(W, H, "Avis de prime : Valentin Périès cherche une alternance de 2 ans, Lyon, hybride ou télétravail, dès maintenant")
+    d = Doc(W, H, "Avis de prime : Valentin Périès cherche une alternance de 2 ans, Lyon, Paris ou toute la France, dès maintenant")
     frame(d)
     # bandeau
     d.add(f'<path d="M1 17a16 16 0 0 1 16-16h846a16 16 0 0 1 16 16v23H1z" fill="#0B1610"/>',
@@ -453,8 +453,8 @@ def build_bounty():
     g, _ = d.text("CONTRAT RECHERCHÉ", X, 104, 50, BEBAS, INK, ls=2); d.add(g)
     g2, w2 = d.text("ALTERNANCE · 2 ANS", X + 12, 146, 30, BEBAS, BG, ls=2)
     d.add(f'<rect x="{X}" y="116" width="{w2+24:.0f}" height="38" fill="{G[4]}"/>', g2)
-    rows = [("FORMATION", "Bac+5 · EPSI Lyon"),
-            ("ZONE", "Lyon · hybride · télétravail"),
+    rows = [("FORMATION", "Master IA · EPSI Lyon"),
+            ("ZONE", "Lyon · Paris · toute la France"),
             ("DÉPART", "dès maintenant")]
     for i, (k, v) in enumerate(rows):
         y = 196 + i * 24
