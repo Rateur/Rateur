@@ -41,9 +41,9 @@ STACK = [  # (catégorie, [(label, icône simple-icons ou None)])
 ]
 
 MISSIONS = [  # id, nom, type, statut, (ligne1, ligne2), kpi ("→" dessiné), légende, lien affiché
-    ("01", "NUTRI-PREDICT", "FULL-STACK", "LIVRÉ",
-     ("Prédit la variation de poids d'une portion.", ""),
-     "R² 0,985", "données simulées", "certif RNCP 2026"),
+    ("01", "NUTRI-PREDICT", "IA · FULL-STACK", "V2 LIVRÉE",
+     ("Coach nutrition qui apprend de vos pesées.", "Modèle sur scanners DXA, LLM en local."),
+     "3,16 → 2,68", "pts d'erreur, formule puis modèle", "nutri-predict.rateur.fr"),
     ("02", "WILDAIPRINT", "VISION", "RE-TESTÉ",
      ("Fuite de données trouvée et corrigée,", "puis 48 % sur 104 photos (DINOv2)."),
      "83 % → 26 %", "annoncé, puis mesuré", "Rateur/WildAIprint-Modele-CNN"),
@@ -510,7 +510,7 @@ def build_missions():
             g, wk = d.text(kpi, 24, 172, 28, BEBAS, G[4], ls=1); d.add(g)
         if kpi_lbl:
             g, _ = d.text(kpi_lbl, 24, 192, 10.5, MONO, DIM); d.add(g)
-        clickable = link.startswith(("Rateur/", "opendata", "contact"))
+        clickable = link.startswith(("Rateur/", "opendata", "contact")) or link.endswith(".rateur.fr")
         g, wl = d.text(link if len(link) < 34 else link[:31] + "…", W - 24 - (16 if clickable else 0), 192, 10.5, MONO,
                        G[3] if clickable else DIM, anchor="end")
         d.add(g)

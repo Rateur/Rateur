@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/mission-01.svg" width="49%" alt="Mission 01, Nutri-Predict, full-stack, livré : prédit la variation de poids d'une portion. R² 0,985 sur données simulées. Certification RNCP 2026." />
+  <a href="https://nutri-predict.rateur.fr/"><img src="./assets/mission-01.svg" width="49%" alt="Mission 01, NutriPredict, IA et full-stack, v2 livrée : coach nutrition qui apprend de vos pesées, modèle entraîné sur des scanners DXA, modèle de langage en local. Erreur de 3,16 points pour la formule publiée, 2,68 pour le modèle." /></a>
   <a href="https://github.com/Rateur/WildAIprint-Modele-CNN"><img src="./assets/mission-02.svg" width="49%" alt="Mission 02, WildAIprint, vision, re-testé : fuite de données corrigée, 83 % annoncés puis 26 % mesurés ; repris avec DINOv2 : 48 % sur 104 photos de test." /></a>
   <a href="https://opendata2025.netlify.app"><img src="./assets/mission-03.svg" width="49%" alt="Mission 03, Observatoire de la parité, data, en ligne : temps de parole femmes / hommes à la TV ; 33 chaînes sur 35 sous les 50 % en 2020." /></a>
   <img src="./assets/mission-04.svg" width="49%" alt="Mission 04, Assistant famille, en cours : répond sur les papiers de la maison, tourne sur mon NAS, rien dans le cloud." />
