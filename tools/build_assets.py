@@ -50,13 +50,9 @@ MISSIONS = [  # id, nom, type, statut, (ligne1, ligne2), kpi ("→" dessiné), l
     ("03", "OBSERVATOIRE PARITÉ", "DATA", "EN LIGNE",
      ("Temps de parole femmes / hommes à la TV.", ""),
      "33 / 35", "chaînes sous les 50 % (2020)", "opendata2025.netlify.app"),
-    ("04", "ASSISTANT FAMILLE", "LOCAL", "EN COURS",
-     ("Répond sur les papiers de la maison.", "Tourne sur mon NAS."),
-     "0 OCTET", "dans le cloud", "privé"),
-    ("05", "SEVENARTLIST", "FULL-STACK", "EN COURS",
-     ("Trouver un film, voir où le regarder,", "suivre sa watchlist."),
-     "NEXT.JS + SUPABASE", "", "Rateur/SevenArtList"),
-    ("06", "?", "", "OUVERT", ("", ""), "", "", EMAIL),
+    ("04", "RUSTART", "RUST · TAURI", "V0.1 LIVRÉE",
+     ("Tous les jeux du PC dans une fenêtre,", "pilotée à la manette. Open source."),
+     "5 LAUNCHERS", "lus sur le disque, sans compte", "rustart.rateur.fr"),
 ]
 
 SECTIONS = [("title-missions", "MISSIONS"), ("title-radar", "RADAR"),
