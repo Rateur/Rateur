@@ -10,7 +10,7 @@ GitHub affiche les SVG comme des <img>, donc aucune police web ne se charge.
 Pour changer un texte, un projet ou une techno : modifie les DONNÉES ci-dessous.
 Polices : Bebas Neue, Share Tech Mono, DotGothic16 (SIL OFL). Icônes : Simple Icons (CC0).
 """
-import json, math, random, hashlib, pathlib
+import json, math, random, pathlib
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
@@ -25,8 +25,7 @@ NAME_1, NAME_2 = "VALENTIN", "PÉRIÈS"
 KATAKANA = "ヴァランタン・ペリエス"
 KICKER = "CHASSEUR DE PRIMES  ·  LYON"
 ROLE = "Développeur IA"
-PROMPT = "> alternance 2 ans · dès maintenant"
-EMAIL = "contact@valentinperies.fr"
+PROMPT = "> Rust, Python, TypeScript · open source"
 
 STACK = [  # (catégorie, [(label, icône simple-icons ou None)])
     ("ML", [("scikit-learn", "scikitlearn"), ("TensorFlow", "tensorflow"), ("Keras", "keras"),
@@ -210,7 +209,7 @@ def arrow(x, y, s, fill):
 def build_banner():
     W, H = 1280, 360
     rnd = random.Random(11)
-    d = Doc(W, H, "Valentin Périès, développeur IA à Lyon, mobile partout en France, en recherche d'alternance de 2 ans")
+    d = Doc(W, H, "Valentin Périès, développeur IA à Lyon : Rust, Python, TypeScript, open source")
     PX, PY, R, T = 985, 182, 146, 40  # planète : centre, rayon, période de rotation (s)
     d.defs += [
         f'<clipPath id="card"><rect width="{W}" height="{H}" rx="16"/></clipPath>',
@@ -425,61 +424,12 @@ def build_radar():
     d.save("radar")
 
 
-# ───────────────────────────── AVIS DE PRIME ─────────────────────────────
-def build_bounty():
-    W, H = 880, 290
-    d = Doc(W, H, "Avis de prime : Valentin Périès cherche une alternance de 2 ans, Lyon, Paris ou toute la France, dès maintenant")
-    frame(d)
-    # bandeau
-    d.add(f'<path d="M1 17a16 16 0 0 1 16-16h846a16 16 0 0 1 16 16v23H1z" fill="#0B1610"/>',
-          f'<line x1="1" y1="40" x2="{W-1}" y2="40" stroke="{G[1]}"/>')
-    g, _ = d.text("AVIS DE PRIME  N° 2026-LYN-01", 26, 26, 11.5, MONO, DIM, ls=2); d.add(g)
-    # identicon (style GitHub) généré depuis le pseudo
-    h = hashlib.md5(b"Rateur").digest()
-    P, C, X0, Y0 = 22, 18, 40, 76
-    for r in range(7):
-        for c in range(4):
-            bit = (h[(r * 4 + c) % 16] >> (c % 8)) & 1
-            lvl = 1 + (h[(r * 3 + c) % 16] % 4) if bit else 0
-            for cc in {c, 6 - c}:
-                d.add(f'<rect x="{X0+cc*P}" y="{Y0+r*P}" width="{C}" height="{C}" rx="3" fill="{G[lvl]}"/>')
-    d.add(f'<rect x="{X0-10}" y="{Y0-10}" width="{7*P+16}" height="{7*P+16}" rx="6" fill="none" stroke="{G[1]}"/>')
-    # titre
-    X = 250
-    g, _ = d.text("CONTRAT RECHERCHÉ", X, 104, 50, BEBAS, INK, ls=2); d.add(g)
-    g2, w2 = d.text("ALTERNANCE · 2 ANS", X + 12, 146, 30, BEBAS, BG, ls=2)
-    d.add(f'<rect x="{X}" y="116" width="{w2+24:.0f}" height="38" fill="{G[4]}"/>', g2)
-    rows = [("FORMATION", "Master IA · EPSI Lyon"),
-            ("ZONE", "Lyon · Paris · toute la France"),
-            ("DÉPART", "dès maintenant")]
-    for i, (k, v) in enumerate(rows):
-        y = 196 + i * 24
-        g, _ = d.text(k, X, y, 12, MONO, DIM, ls=1.5); d.add(g)
-        g, _ = d.text(v, X + 104, y, 14, MONO, INK); d.add(g)
-    g, w = d.text(EMAIL, W - 44, H - 22, 13, MONO, G[4], anchor="end"); d.add(g)
-    d.add(arrow(W - 44 - w - 18, H - 32, 10, G[4]))
-    # tampon
-    sx, sy = 728, 148
-    gs, ws = d.text("DISPONIBLE", 0, 15, 34, BEBAS, AMBER, ls=3, anchor="middle")
-    d.add(f'<g transform="translate({sx} {sy}) rotate(-9)"><g opacity="0">'
-          f'<animate attributeName="opacity" from="0" to=".92" begin=".9s" dur=".12s" fill="freeze"/>'
-          f'<animateTransform attributeName="transform" type="scale" values="1.6;.96;1" keyTimes="0;.7;1" begin=".9s" dur=".35s" fill="freeze"/>'
-          f'<rect x="{-ws/2-16:.0f}" y="-26" width="{ws+32:.0f}" height="54" rx="4" fill="none" stroke="{AMBER}" stroke-width="3"/>'
-          f'<rect x="{-ws/2-10:.0f}" y="-20" width="{ws+20:.0f}" height="42" rx="2" fill="none" stroke="{AMBER}" stroke-width="1"/>'
-          f'{gs}</g></g>')
-    scanlines(d, .08)
-    d.save("bounty")
-
-
 # ───────────────────────────── CARTES MISSIONS ─────────────────────────────
 def build_missions():
     W, H = 430, 214
     for mid, name, typ, status, (l1, l2), kpi, kpi_lbl, link in MISSIONS:
         d = Doc(W, H, f"Mission {mid} : {name.title()} — {l1} {l2}")
-        open_slot = typ == "ALTERNANCE"
-        frame(d, 14, BG, G[2] if open_slot else EDGE)
-        if open_slot:
-            d.add(f'<rect x="8" y="8" width="{W-16}" height="{H-16}" rx="10" fill="none" stroke="{G[1]}" stroke-dasharray="4 5"/>')
+        frame(d, 14, BG, EDGE)
         g, _ = d.text(mid, 24, 36, 16, BEBAS, DIM, ls=2); d.add(g)
         live = status in ("EN COURS", "OUVERT")
         col = AMBER if live else G[4]
@@ -883,7 +833,7 @@ def build_signal(live):
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     print("Génération des assets :")
-    build_banner(); build_radar(); build_bounty(); build_missions(); build_sumi(); build_titles(); build_buttons(); build_footer()
+    build_banner(); build_radar(); build_missions(); build_sumi(); build_titles(); build_buttons(); build_footer()
     live = None
     try:
         live = fetch_live()

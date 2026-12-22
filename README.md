@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://valentinperies.fr/?v=xp"><img src="./assets/banner.svg" width="100%" alt="Valentin Périès, développeur IA à Lyon, mobile partout en France, en recherche d'alternance de 2 ans" /></a>
+<a href="https://valentinperies.fr/?v=xp"><img src="./assets/banner.svg" width="100%" alt="Valentin Périès, développeur IA à Lyon : Rust, Python, TypeScript, open source" /></a>
 
 <br/><br/>
 
@@ -10,10 +10,6 @@
 <a href="https://www.instagram.com/valentin.peries/"><img src="./assets/btn-instagram.svg" height="46" alt="Instagram : @valentin.peries" /></a>
 
 </div>
-
-<br/>
-
-<a href="mailto:contact@valentinperies.fr"><img src="./assets/bounty.svg" width="100%" alt="Contrat recherché : alternance de 2 ans. Valentin Périès, développeur. Master IA, EPSI Lyon. Lyon, Paris ou toute la France, dès maintenant. contact@valentinperies.fr" /></a>
 
 <br/>
 
