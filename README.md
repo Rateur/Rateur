@@ -26,7 +26,7 @@
 <p align="center">
   <a href="https://nutri-predict.rateur.fr/"><img src="./assets/mission-01.svg" width="49%" alt="Mission 01, NutriPredict, IA et full-stack, v2 livrée : coach nutrition qui apprend de vos pesées, modèle entraîné sur des scanners DXA, modèle de langage en local. Erreur de 3,16 points pour la formule publiée, 2,68 pour le modèle." /></a>
   <a href="https://github.com/Rateur/WildAIprint-Modele-CNN"><img src="./assets/mission-02.svg" width="49%" alt="Mission 02, WildAIprint, vision, re-testé : fuite de données corrigée, 83 % annoncés puis 26 % mesurés ; repris avec DINOv2 : 48 % sur 104 photos de test." /></a>
-  <a href="https://opendata2025.netlify.app"><img src="./assets/mission-03.svg" width="49%" alt="Mission 03, Observatoire de la parité, data, en ligne : temps de parole femmes / hommes à la TV ; 33 chaînes sur 35 sous les 50 % en 2020." /></a>
+  <a href="https://koe.rateur.fr/"><img src="./assets/mission-03.svg" width="49%" alt="Mission 03, Koe, skill pour Claude, en ligne : une note vocale en vrac devient un prompt clair, open source. Un conseil de 5 agents débat de l'idée avant d'écrire." /></a>
   <a href="https://rustart.rateur.fr/"><img src="./assets/mission-04.svg" width="49%" alt="Mission 04, Rustart, Rust et Tauri, v0.1 livrée : tous les jeux du PC dans une fenêtre, pilotée à la manette, open source. Lit 5 launchers sur le disque, sans compte." /></a>
 </p>
 
