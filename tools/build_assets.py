@@ -57,9 +57,9 @@ MISSIONS = [  # id, nom, type, statut, (ligne1, ligne2), kpi ("→" dessiné), l
 SECTIONS = [("title-missions", "MISSIONS"), ("title-radar", "RADAR"),
             ("title-signal", "SIGNAL"), ("title-soundtrack", "BANDE-SON")]
 
-SUMI = {"name": "SUMI", "version": "v0.9.1 · MIT",
-        "pitch": ("Une île en haut de l'écran Windows.", "L'heure, puis la musique."),
-        "link": "sumi.rateur.fr"}
+SUMI = {"name": "SUMI", "version": "v0.15.2 · MIT",
+        "pitch": ("Une île en haut de l'écran Windows.", "Heure, musique, barre de commande."),
+        "link": "sumi-island.com"}
 FEATURED_TECH = {"Rust", "Tauri", "Svelte"}  # la stack de Sumi, en ambre
 SUMI_LOGO = "M292 330H732A80 80 0 0 1 732 490H566C540 490 522.5 525.3 553.1 551A64 64 0 1 1 470.9 551C501.5 525.3 484 490 458 490H292A80 80 0 0 1 292 330Z"
 

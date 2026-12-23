@@ -16,7 +16,7 @@
 <img src="./assets/title-missions.svg" width="100%" alt="Missions" />
 
 <p align="center">
-  <a href="https://sumi.rateur.fr/"><img src="./assets/mission-sumi.svg" width="100%" alt="Sumi : une île en haut de l'écran Windows qui affiche l'heure, puis la musique. Rust, Tauri, Svelte. v0.10.2, 13 versions depuis le 12 novembre, plus de 480 tests, MIT." /></a>
+  <a href="https://sumi-island.com/fr/"><img src="./assets/mission-sumi.svg" width="100%" alt="Sumi : une île en haut de l'écran Windows, avec l'heure, la musique et une barre de commande. Rust, Tauri, Svelte. Gratuit et open source." /></a>
 </p>
 
 <p align="center">
